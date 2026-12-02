@@ -1,15 +1,20 @@
 {
-  "name": "tinypng-mcp-server",
-  "version": "0.0.1",
-  "description": "MCP server for TinyPNG",
+  "name": "@dimasites/tinypng-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for TinyPNG (updated fork of aiyogg/tinypng-mcp-server)",
   "author": {
     "name": "Chuck",
     "email": "403chuck@gmail.com"
   },
-  "homepage": "https://github.com/aiyogg/tinypng-mcp-server#readme",
+  "contributors": [
+    {
+      "name": "dimasites"
+    }
+  ],
+  "homepage": "https://github.com/dimasites/tinypng-mcp-server#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/aiyogg/tinypng-mcp-server"
+    "url": "git+https://github.com/dimasites/tinypng-mcp-server.git"
   },
   "type": "module",
   "main": "dist/index.js",
@@ -17,9 +22,15 @@
   "types": "dist/index.d.ts",
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
-  "access": "public",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "bin": {
     "tinypng-mcp-server": "./dist/index.js"
   },
